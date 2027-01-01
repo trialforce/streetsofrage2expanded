@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const rom = require('node:fs').readFileSync(require('node:path').join(__dirname,'../build',require('../versao').arquivo));
+const rom = require('node:fs').readFileSync(require('node:path').join(__dirname,'../build',require('../version').filename));
 const ram = Buffer.alloc(65536);
 
 // Simulate only the two new instruction sequences using bytes from the build.

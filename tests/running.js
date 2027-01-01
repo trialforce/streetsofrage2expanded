@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const path = require('node:path');
-const rom = require('node:fs').readFileSync(path.join(__dirname,'../build',require('../versao').arquivo));
+const rom = require('node:fs').readFileSync(path.join(__dirname,'../build',require('../version').filename));
 const read = require('../patches/run-sheet');
 const { colors } = require('../patches/same-character');
 

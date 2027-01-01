@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const rom=require('node:fs').readFileSync(require('node:path').join(
-  __dirname,'..','build',require('../versao').arquivo));
+  __dirname,'..','build',require('../version').filename));
 
 // Follow the Obj_Combo branch to the selected action.
 function action(anim,d7,{run=false,damage=false,health=true,air=false}={}) {

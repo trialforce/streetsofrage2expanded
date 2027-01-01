@@ -7,7 +7,7 @@ const assert=require('node:assert/strict');
 const {spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const build=path.join(root,'build');
-const rom=fs.readFileSync(path.join(build,require('../versao').arquivo));
+const rom=fs.readFileSync(path.join(build,require('../version').filename));
 const base=0x2c0000, success=base+0x7000, failure=success+16;
 const hex=n=>(n>>>0).toString(16).padStart(8,'0');
 let pc=base;

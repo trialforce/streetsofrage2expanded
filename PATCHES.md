@@ -62,7 +62,7 @@ Run the tests from the project root after rebuilding. For example, `node tests/o
 - [same-character.js](patches/same-character.js) enables duplicate picks at `0x434`. For matching fighters, P2 graphics loading at `0x55C` uses recolored copies in the 2.5 MiB expansion. These approximate the Duel colors while leaving the enemy palette free. Duel retains its original palette.
 - [no-friendly-fire.js](patches/no-friendly-fire.js) disables friendly fire in co-op without a menu toggle. Strikes, thrown weapons and thrown enemies skip the partner. Players can still grab and throw each other without landing damage. Duel keeps its original rules. Test with `no-friendly-fire.js`.
 - [hidden-options.js](patches/hidden-options.js) unlocks Very Easy, Mania and stages 1 through 8 in Options. At `0xFC58`, replace `08 38` with `60 16` to branch to `0xFC70`.
-- [title.js](patches/title.js) writes the international title and edition to the header. The title screen shows **EXPANDED** under the logo and the version and date below PRESS START. Edit `versao.js` to change the edition and output filename.
+- [title.js](patches/title.js) writes the international title and edition to the header. The title screen shows **EXPANDED** under the logo and the version and date below PRESS START. Edit `version.js` to change the edition and output filename.
 
 ## Adding a patch
 

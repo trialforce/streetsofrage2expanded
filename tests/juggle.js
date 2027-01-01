@@ -6,7 +6,7 @@ const path = require('node:path');
 const gravity = require('../patches/gravity');
 const read = name => fs.readFileSync(path.join(__dirname,'..',name));
 const base = read('roms/sor2.bin');
-const rom = read(path.join('build',require('../versao').arquivo));
+const rom = read(path.join('build',require('../version').filename));
 
 // Check branch destinations and return instructions.
 let freeOffset = 0x1f4bc0;

@@ -1,7 +1,7 @@
 'use strict';
 const assert = require('node:assert/strict');
 const rom = require('node:fs').readFileSync(require('node:path').join(
-  __dirname,'..','build',require('../versao').arquivo));
+  __dirname,'..','build',require('../version').filename));
 const p1=0xffffef00, p2=0xfffff000, enemy=0xfffff100;
 
 // Execute the actual branches of all three filters in the built ROM.

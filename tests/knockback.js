@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const rom = require('node:fs').readFileSync(require('node:path').join(__dirname,'../build',require('../versao').arquivo));
+const rom = require('node:fs').readFileSync(require('node:path').join(__dirname,'../build',require('../version').filename));
 const scale = 65536;
 
 // Simulate impulse selection from the build using Chk_Hit registers.

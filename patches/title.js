@@ -1,6 +1,6 @@
 'use strict';
 
-const { nome: name, edicao: edition } = require('../versao');
+const { name, edition } = require('../version');
 
 module.exports = function setTitle(rom) {
   // The international Mega Drive title field holds 48 ASCII bytes.

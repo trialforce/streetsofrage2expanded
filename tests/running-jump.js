@@ -3,7 +3,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const rom = fs.readFileSync(path.join(__dirname,'../build',require('../versao').arquivo));
+const rom = fs.readFileSync(path.join(__dirname,'../build',require('../version').filename));
 const ram = Buffer.alloc(65536);
 
 // Run the new 68000 instructions and the original Obj_Jump movement step.

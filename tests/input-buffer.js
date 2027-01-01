@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const rom=require('node:fs').readFileSync(require('node:path').join(
-  __dirname,'..','build',require('../versao').arquivo));
+  __dirname,'..','build',require('../version').filename));
 const { bufferFrames }=require('../patches/input-buffer');
 const ram=Buffer.alloc(65536);
 ram[0xfc03]=0x14;

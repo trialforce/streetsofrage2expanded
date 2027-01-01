@@ -8,7 +8,7 @@ const patches = require('./patches');
 const { criar, aplicar } = require('./ips');
 
 const base = path.join(__dirname, 'roms', 'sor2.bin');
-const output = path.join(__dirname, 'build', require('./versao').arquivo);
+const output = path.join(__dirname, 'build', require('./version').filename);
 const original = fs.readFileSync(base);
 let rom = Buffer.from(original);
 const hash = createHash('sha256').update(rom).digest('hex');

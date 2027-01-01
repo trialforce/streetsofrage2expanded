@@ -1,7 +1,7 @@
 'use strict';
 const assert = require('node:assert/strict');
 const rom = require('node:fs').readFileSync(require('node:path').join(
-  __dirname,'..','build',require('../versao').arquivo));
+  __dirname,'..','build',require('../version').filename));
 const w = p => rom.readUInt16BE(p);
 const l = p => rom.readUInt32BE(p);
 assert.equal(rom.length,0x300000);
