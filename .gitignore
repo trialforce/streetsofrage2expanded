@@ -1,0 +1,10 @@
+/roms/
+/blastem/
+/build/
+/references/*
+!/references/six-button-controls.md
+/node_modules/
+*.bin
+*.gen
+*.smd
+/sor2*.md
